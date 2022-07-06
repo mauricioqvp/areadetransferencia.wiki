@@ -1,3 +1,7 @@
+**_Localização da aplicação:_**
+C:\Users\mauri\Documents\workspace-spring-tool-suite-4-4.6.0.RELEASE\areatransferencia
+(back e fron-end)
+
 Dificuldade para implementar as funções
 - Copy: copiar para a área de transferencia
 - Update: atualizar o conteúdo
