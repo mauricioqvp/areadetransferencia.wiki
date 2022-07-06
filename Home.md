@@ -1,4 +1,5 @@
-![Tela principal](https://github.com/mauricioqvp/assets/blob/main/AreaDeTransferenciaAssets/img/areadetransferencia.png)**_Localização da aplicação:_**
+![Tela principal](https://github.com/mauricioqvp/assets/blob/main/AreaDeTransferenciaAssets/img/areadetransferencia.png)
+
 
 C:\Users\mauri\Documents\workspace-spring-tool-suite-4-4.6.0.RELEASE\areatransferencia
 (back e fron-end)
